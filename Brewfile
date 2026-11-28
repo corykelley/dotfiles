@@ -1,7 +1,4 @@
-tap "nikitabobko/tap"
-brew "cask"
 brew "git"
-brew "heroku"
 brew "pkgconf"
 brew "pnpm"
 brew "pyenv"

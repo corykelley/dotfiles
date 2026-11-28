@@ -35,7 +35,7 @@ That installs everything declared in `Brewfile` (CLI tools, GUI apps, etc.). Use
 To refresh the Brewfile from what you currently have installed:
 
 ```zsh
-brew bundle dump --force --describe
+brew bundle dump --force
 ```
 
 (Review the diff before committing; it overwrites `Brewfile`.)

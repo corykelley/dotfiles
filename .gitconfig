@@ -9,3 +9,5 @@
   ui = auto
 [core]
   excludesfile = ~/.gitignore_global
+[alias]
+  sync = !git fetch --all && git pull --ff-only
